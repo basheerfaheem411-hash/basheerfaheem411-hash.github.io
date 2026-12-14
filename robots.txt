@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://basheerfaheem411-hash.github.io/SEO-TEST1/sitemap.xml
